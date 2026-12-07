@@ -55,6 +55,9 @@ class AuthNotifier extends StateNotifier<AuthState> {
   Future<void> bootstrapSession() async {
     state = state.copyWith(status: AuthStatus.initializing, clearError: true);
     try {
+      // Allow SplashScreen to paint and display briefly before transitioning
+      await Future<void>.delayed(const Duration(milliseconds: 550));
+
       final repo = _ref.read(authRepositoryProvider);
       if (repo.currentUid == null) {
         state = state.copyWith(
@@ -64,7 +67,9 @@ class AuthNotifier extends StateNotifier<AuthState> {
         return;
       }
 
-      final profile = await repo.fetchCurrentUserProfile();
+      final profile = await repo
+          .fetchCurrentUserProfile()
+          .timeout(const Duration(seconds: 12));
       if (!profile.isActive) {
         await repo.signOut();
         state = state.copyWith(

@@ -25,6 +25,7 @@ class AppTheme {
       useMaterial3: true,
       colorScheme: colorScheme,
       scaffoldBackgroundColor: AppColors.warmCream,
+      cardColor: AppColors.white,
       textTheme: baseTextTheme.apply(
         bodyColor: AppColors.darkText,
         displayColor: AppColors.darkText,
@@ -41,21 +42,12 @@ class AppTheme {
           color: AppColors.darkText,
         ),
       ),
-      cardTheme: CardThemeData(
-        color: AppColors.white,
-        elevation: 0,
-        margin: EdgeInsets.zero,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-          side: const BorderSide(color: AppColors.borderLight, width: 1),
-        ),
-      ),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           backgroundColor: AppColors.deepBurgundy,
           foregroundColor: AppColors.white,
-          disabledBackgroundColor: AppColors.deepBurgundy.withValues(alpha: 0.45),
-          disabledForegroundColor: AppColors.white.withValues(alpha: 0.8),
+          disabledBackgroundColor: AppColors.deepBurgundy.withOpacity(0.45),
+          disabledForegroundColor: AppColors.white.withOpacity(0.8),
           minimumSize: const Size(double.infinity, 52),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),

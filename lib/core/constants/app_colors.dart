@@ -23,22 +23,22 @@ class AppColors {
   static Color statusBackground(String status) {
     switch (status.toLowerCase()) {
       case 'pending':
-        return warningAmber.withValues(alpha: 0.14);
+        return warningAmber.withOpacity(0.14);
       case 'accepted':
-        return infoBlue.withValues(alpha: 0.14);
+        return infoBlue.withOpacity(0.14);
       case 'preparing':
-        return purplePreparing.withValues(alpha: 0.14);
+        return purplePreparing.withOpacity(0.14);
       case 'ready':
-        return goldenAccent.withValues(alpha: 0.22);
+        return goldenAccent.withOpacity(0.22);
       case 'out for delivery':
-        return const Color(0xFF0EA5E9).withValues(alpha: 0.15);
+        return const Color(0xFF0EA5E9).withOpacity(0.15);
       case 'delivered':
-        return successGreen.withValues(alpha: 0.14);
+        return successGreen.withOpacity(0.14);
       case 'cancelled':
       case 'rejected':
-        return errorRed.withValues(alpha: 0.14);
+        return errorRed.withOpacity(0.14);
       default:
-        return mutedText.withValues(alpha: 0.12);
+        return mutedText.withOpacity(0.12);
     }
   }
 

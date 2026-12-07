@@ -41,6 +41,9 @@ class ErrorMapper {
           return 'Authentication could not be completed. Please try again.';
       }
     }
+    if (error is StateError) {
+      return error.message;
+    }
     if (error is SocketException) {
       return 'Unable to connect. Please check your internet connection.';
     }

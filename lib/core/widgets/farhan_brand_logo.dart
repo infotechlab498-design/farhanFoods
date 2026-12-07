@@ -22,7 +22,7 @@ class FarhanBrandLogo extends StatelessWidget {
         lightOnDark ? AppColors.goldenAccent : AppColors.deepBurgundy;
     final crestColor = lightOnDark ? AppColors.white : AppColors.deepBurgundy;
     final subtitleColor = lightOnDark
-        ? AppColors.white.withValues(alpha: 0.9)
+        ? AppColors.white.withOpacity(0.9)
         : AppColors.mutedText;
 
     return Column(
@@ -32,11 +32,11 @@ class FarhanBrandLogo extends StatelessWidget {
           padding: EdgeInsets.all(iconSize * 0.24),
           decoration: BoxDecoration(
             color: lightOnDark
-                ? AppColors.white.withValues(alpha: 0.14)
-                : AppColors.deepBurgundy.withValues(alpha: 0.08),
+                ? AppColors.white.withOpacity(0.14)
+                : AppColors.deepBurgundy.withOpacity(0.08),
             shape: BoxShape.circle,
             border: Border.all(
-              color: crestColor.withValues(alpha: 0.25),
+              color: crestColor.withOpacity(0.25),
               width: 1.5,
             ),
           ),

@@ -210,7 +210,7 @@ class _AdminCustomersScreenState extends ConsumerState<AdminCustomersScreen> {
                             onTap: () => _viewCustomerDetails(c),
                             leading: CircleAvatar(
                               backgroundColor:
-                                  AppColors.deepBurgundy.withValues(alpha: 0.12),
+                                  AppColors.deepBurgundy.withOpacity(0.12),
                               child: Text(
                                 c.name.isNotEmpty
                                     ? c.name[0].toUpperCase()
@@ -231,7 +231,7 @@ class _AdminCustomersScreenState extends ConsumerState<AdminCustomersScreen> {
                             isThreeLine: true,
                             trailing: Switch(
                               value: c.isActive,
-                              activeThumbColor: AppColors.successGreen,
+                              activeColor: AppColors.successGreen,
                               onChanged: (v) => _toggleCustomerActive(c, v),
                             ),
                           ),

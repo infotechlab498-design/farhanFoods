@@ -93,7 +93,7 @@ class _AdminShellState extends ConsumerState<AdminShell> {
                             return ListTile(
                               tileColor: n.isRead
                                   ? null
-                                  : AppColors.goldenAccent.withValues(alpha: 0.1),
+                                  : AppColors.goldenAccent.withOpacity(0.1),
                               leading: CircleAvatar(
                                 backgroundColor: n.isRead
                                     ? AppColors.softSand
@@ -421,7 +421,7 @@ class _NavItem extends StatelessWidget {
       child: ListTile(
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         tileColor: selected
-            ? AppColors.white.withValues(alpha: 0.16)
+            ? AppColors.white.withOpacity(0.16)
             : Colors.transparent,
         leading: Icon(
           icon,
@@ -431,7 +431,7 @@ class _NavItem extends StatelessWidget {
         title: Text(
           label,
           style: TextStyle(
-            color: selected ? AppColors.white : Colors.white.withValues(alpha: 0.85),
+            color: selected ? AppColors.white : Colors.white.withOpacity(0.85),
             fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
             fontSize: 14,
           ),

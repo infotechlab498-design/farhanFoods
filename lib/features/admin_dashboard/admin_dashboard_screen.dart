@@ -126,7 +126,7 @@ class AdminDashboardScreen extends ConsumerWidget {
                               Container(
                                 padding: const EdgeInsets.all(7),
                                 decoration: BoxDecoration(
-                                  color: kpi.color.withValues(alpha: 0.12),
+                                  color: kpi.color.withOpacity(0.12),
                                   borderRadius: BorderRadius.circular(10),
                                 ),
                                 child: Icon(kpi.icon, color: kpi.color, size: 18),
@@ -303,7 +303,7 @@ class AdminDashboardScreen extends ConsumerWidget {
                             contentPadding: EdgeInsets.zero,
                             leading: CircleAvatar(
                               backgroundColor:
-                                  AppColors.deepBurgundy.withValues(alpha: 0.1),
+                                  AppColors.deepBurgundy.withOpacity(0.1),
                               child: const Icon(
                                 Icons.local_dining_rounded,
                                 color: AppColors.deepBurgundy,
@@ -430,7 +430,7 @@ class _SalesChartCard extends StatelessWidget {
                             belowBarData: BarAreaData(
                               show: true,
                               color: AppColors.deepBurgundy
-                                  .withValues(alpha: 0.12),
+                                  .withOpacity(0.12),
                             ),
                             spots: List.generate(
                               points.length,

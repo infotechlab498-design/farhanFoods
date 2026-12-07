@@ -1,9 +1,24 @@
 import 'package:firebase_auth/firebase_auth.dart';
-import '../firebase_options.dart';
+import 'package:firebase_core/firebase_core.dart';
 
 class AuthService {
+  static bool _firebaseInitialized = false;
+
+  static void markFirebaseInitialized(bool value) {
+    _firebaseInitialized = value;
+  }
+
+  static bool get isFirebaseAvailable {
+    if (_firebaseInitialized) return true;
+    try {
+      return Firebase.apps.isNotEmpty;
+    } catch (_) {
+      return false;
+    }
+  }
+
   FirebaseAuth? get _authOrNull {
-    if (!DefaultFirebaseOptions.isConfigured) return null;
+    if (!isFirebaseAvailable) return null;
     try {
       return FirebaseAuth.instance;
     } catch (_) {

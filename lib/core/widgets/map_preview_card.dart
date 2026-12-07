@@ -66,7 +66,7 @@ class MapPreviewCard extends StatelessWidget {
                             vertical: 2,
                           ),
                           decoration: BoxDecoration(
-                            color: AppColors.white.withValues(alpha: 0.92),
+                            color: AppColors.white.withOpacity(0.92),
                             borderRadius: BorderRadius.circular(8),
                           ),
                           child: Text(
@@ -98,7 +98,7 @@ class MapPreviewCard extends StatelessWidget {
                           borderRadius: BorderRadius.circular(10),
                           boxShadow: [
                             BoxShadow(
-                              color: Colors.black.withValues(alpha: 0.08),
+                              color: Colors.black.withOpacity(0.08),
                               blurRadius: 6,
                             ),
                           ],
@@ -164,10 +164,10 @@ class _MapGridPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final roadPaint = Paint()
-      ..color = Colors.white.withValues(alpha: 0.65)
+      ..color = Colors.white.withOpacity(0.65)
       ..strokeWidth = 3;
     final minorPaint = Paint()
-      ..color = Colors.white.withValues(alpha: 0.35)
+      ..color = Colors.white.withOpacity(0.35)
       ..strokeWidth = 1.2;
 
     canvas.drawLine(

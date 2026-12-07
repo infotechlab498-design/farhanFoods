@@ -38,7 +38,7 @@ class SplashScreen extends ConsumerWidget {
                   height: 240,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: AppColors.goldenAccent.withValues(alpha: 0.12),
+                    color: AppColors.goldenAccent.withOpacity(0.12),
                   ),
                 ),
               ),
@@ -50,7 +50,7 @@ class SplashScreen extends ConsumerWidget {
                   height: 280,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: AppColors.restaurantRed.withValues(alpha: 0.28),
+                    color: AppColors.restaurantRed.withOpacity(0.28),
                   ),
                 ),
               ),

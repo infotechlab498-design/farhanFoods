@@ -97,7 +97,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         Container(
                           padding: const EdgeInsets.all(8),
                           decoration: BoxDecoration(
-                            color: AppColors.white.withValues(alpha: 0.14),
+                            color: AppColors.white.withOpacity(0.14),
                             shape: BoxShape.circle,
                           ),
                           child: const Icon(
@@ -246,12 +246,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                             height: 84,
                             decoration: BoxDecoration(
                               shape: BoxShape.circle,
-                              color: AppColors.goldenAccent.withValues(
-                                alpha: 0.16,
+                              color: AppColors.goldenAccent.withOpacity(0.16,
                               ),
                               border: Border.all(
-                                color: AppColors.goldenAccent.withValues(
-                                  alpha: 0.45,
+                                color: AppColors.goldenAccent.withOpacity(0.45,
                                 ),
                               ),
                             ),
@@ -326,10 +324,12 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 
             if (menu.isLoading && menu.products.isEmpty)
               const SliverFillRemaining(
+                hasScrollBody: false,
                 child: LoadingView(message: 'Loading Farhan Foods menu...'),
               )
             else if (menu.errorMessage != null && menu.products.isEmpty)
               SliverFillRemaining(
+                hasScrollBody: false,
                 child: ErrorStateView(
                   message: menu.errorMessage!,
                   onRetry: () => ref.read(menuProvider.notifier).loadMenu(),
@@ -337,6 +337,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               )
             else if (menu.activeProducts.isEmpty)
               const SliverFillRemaining(
+                hasScrollBody: false,
                 child: EmptyStateView(
                   icon: Icons.restaurant_rounded,
                   title: 'Menu Coming Soon',
@@ -468,7 +469,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
       ),
       bottomNavigationBar: NavigationBar(
         backgroundColor: AppColors.white,
-        indicatorColor: AppColors.deepBurgundy.withValues(alpha: 0.12),
+        indicatorColor: AppColors.deepBurgundy.withOpacity(0.12),
         selectedIndex: 0,
         onDestinationSelected: (idx) {
           switch (idx) {

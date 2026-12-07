@@ -39,7 +39,7 @@ class ProductGridCard extends StatelessWidget {
                 if (!available)
                   Positioned.fill(
                     child: Container(
-                      color: Colors.black.withValues(alpha: 0.45),
+                      color: Colors.black.withOpacity(0.45),
                       alignment: Alignment.center,
                       child: Container(
                         padding: const EdgeInsets.symmetric(
@@ -180,7 +180,7 @@ class ProductListCard extends StatelessWidget {
                               vertical: 3,
                             ),
                             decoration: BoxDecoration(
-                              color: AppColors.errorRed.withValues(alpha: 0.12),
+                              color: AppColors.errorRed.withOpacity(0.12),
                               borderRadius: BorderRadius.circular(10),
                             ),
                             child: const Text(
@@ -233,7 +233,7 @@ class ProductListCard extends StatelessWidget {
                           decoration: BoxDecoration(
                             color: available
                                 ? AppColors.deepBurgundy
-                                : AppColors.mutedText.withValues(alpha: 0.25),
+                                : AppColors.mutedText.withOpacity(0.25),
                             borderRadius: BorderRadius.circular(10),
                           ),
                           child: Text(

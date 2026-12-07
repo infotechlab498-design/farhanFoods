@@ -12,8 +12,15 @@ class EnvConfig {
     if (_dartDefineAppsScriptUrl.trim().isNotEmpty) {
       return _dartDefineAppsScriptUrl.trim();
     }
-    final envValue = dotenv.maybeGet('APPS_SCRIPT_BASE_URL') ?? '';
-    return envValue.trim();
+    try {
+      if (dotenv.isInitialized) {
+        final envValue = dotenv.maybeGet('APPS_SCRIPT_BASE_URL') ?? '';
+        return envValue.trim();
+      }
+    } catch (_) {
+      // Safe fallback when dotenv asset is absent
+    }
+    return '';
   }
 
   static bool get isAppsScriptConfigured {

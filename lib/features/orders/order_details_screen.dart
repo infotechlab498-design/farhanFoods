@@ -80,6 +80,17 @@ class _OrderDetailsScreenState extends ConsumerState<OrderDetailsScreen> {
       );
     }
 
+    if (_order == null) {
+      return Scaffold(
+        appBar: AppBar(title: const Text('Order Details')),
+        body: const EmptyStateView(
+          icon: Icons.receipt_long_outlined,
+          title: 'Order Not Found',
+          subtitle: 'We could not load this order.',
+        ),
+      );
+    }
+
     final order = _order!;
     const timelineSteps = [
       AppConstants.statusPending,

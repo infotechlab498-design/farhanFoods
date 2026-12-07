@@ -139,6 +139,17 @@ class _ProductDetailsScreenState extends ConsumerState<ProductDetailsScreen> {
       );
     }
 
+    if (_product == null) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: const EmptyStateView(
+          icon: Icons.no_food_rounded,
+          title: 'Product Unavailable',
+          subtitle: 'This dish could not be found.',
+        ),
+      );
+    }
+
     final product = _product!;
     final unitPrice = _selectedPortion != null
         ? product.priceForPortion(_selectedPortion!)
@@ -156,7 +167,7 @@ class _ProductDetailsScreenState extends ConsumerState<ProductDetailsScreen> {
             leading: Padding(
               padding: const EdgeInsets.all(8),
               child: CircleAvatar(
-                backgroundColor: Colors.black.withValues(alpha: 0.45),
+                backgroundColor: Colors.black.withOpacity(0.45),
                 child: IconButton(
                   icon: const Icon(
                     Icons.arrow_back_ios_new_rounded,
@@ -178,7 +189,7 @@ class _ProductDetailsScreenState extends ConsumerState<ProductDetailsScreen> {
                   ),
                   if (!product.isOrderable)
                     Container(
-                      color: Colors.black.withValues(alpha: 0.5),
+                      color: Colors.black.withOpacity(0.5),
                       alignment: Alignment.center,
                       child: Container(
                         padding: const EdgeInsets.symmetric(
@@ -220,7 +231,7 @@ class _ProductDetailsScreenState extends ConsumerState<ProductDetailsScreen> {
                           vertical: 4,
                         ),
                         decoration: BoxDecoration(
-                          color: AppColors.deepBurgundy.withValues(alpha: 0.1),
+                          color: AppColors.deepBurgundy.withOpacity(0.1),
                           borderRadius: BorderRadius.circular(12),
                         ),
                         child: Text(
@@ -240,8 +251,8 @@ class _ProductDetailsScreenState extends ConsumerState<ProductDetailsScreen> {
                         ),
                         decoration: BoxDecoration(
                           color: product.isOrderable
-                              ? AppColors.successGreen.withValues(alpha: 0.12)
-                              : AppColors.errorRed.withValues(alpha: 0.12),
+                              ? AppColors.successGreen.withOpacity(0.12)
+                              : AppColors.errorRed.withOpacity(0.12),
                           borderRadius: BorderRadius.circular(12),
                         ),
                         child: Text(
@@ -404,7 +415,7 @@ class _PortionCard extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 12),
         decoration: BoxDecoration(
           color: isSelected
-              ? AppColors.deepBurgundy.withValues(alpha: 0.08)
+              ? AppColors.deepBurgundy.withOpacity(0.08)
               : AppColors.white,
           borderRadius: BorderRadius.circular(14),
           border: Border.all(

@@ -182,7 +182,7 @@ class ProfileScreen extends ConsumerWidget {
                         CircleAvatar(
                           radius: 40,
                           backgroundColor:
-                              AppColors.deepBurgundy.withValues(alpha: 0.12),
+                              AppColors.deepBurgundy.withOpacity(0.12),
                           child: Text(
                             user.name.isNotEmpty
                                 ? user.name[0].toUpperCase()

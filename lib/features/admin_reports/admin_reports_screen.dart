@@ -29,10 +29,10 @@ class AdminReportsScreen extends ConsumerWidget {
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: AppColors.successGreen.withValues(alpha: 0.1),
+              color: AppColors.successGreen.withOpacity(0.1),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: AppColors.successGreen.withValues(alpha: 0.35),
+                color: AppColors.successGreen.withOpacity(0.35),
               ),
             ),
             child: const Row(

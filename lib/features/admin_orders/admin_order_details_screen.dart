@@ -155,6 +155,14 @@ class _AdminOrderDetailsScreenState
       return ErrorStateView(message: _error!, onRetry: _fetchOrder);
     }
 
+    if (_order == null) {
+      return const EmptyStateView(
+        icon: Icons.receipt_long_outlined,
+        title: 'Order Not Found',
+        subtitle: 'This order could not be loaded.',
+      );
+    }
+
     final order = _order!;
 
     return SingleChildScrollView(
@@ -217,7 +225,7 @@ class _AdminOrderDetailsScreenState
                       width: double.infinity,
                       padding: const EdgeInsets.all(10),
                       decoration: BoxDecoration(
-                        color: AppColors.errorRed.withValues(alpha: 0.08),
+                        color: AppColors.errorRed.withOpacity(0.08),
                         borderRadius: BorderRadius.circular(10),
                       ),
                       child: Text(

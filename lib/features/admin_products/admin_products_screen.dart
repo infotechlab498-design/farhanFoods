@@ -296,7 +296,7 @@ class _AdminProductsScreenState extends ConsumerState<AdminProductsScreen> {
                                               ),
                                               Switch(
                                                 value: p.isAvailable,
-                                                activeThumbColor:
+                                                activeColor:
                                                     AppColors.successGreen,
                                                 onChanged: (v) =>
                                                     _toggleAvailability(p, v),
@@ -312,7 +312,7 @@ class _AdminProductsScreenState extends ConsumerState<AdminProductsScreen> {
                                               ),
                                               Switch(
                                                 value: p.isActive,
-                                                activeThumbColor:
+                                                activeColor:
                                                     AppColors.deepBurgundy,
                                                 onChanged: (v) =>
                                                     _toggleActive(p, v),

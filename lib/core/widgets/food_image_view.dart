@@ -35,7 +35,7 @@ class FoodImageView extends StatelessWidget {
             end: Alignment.bottomRight,
             colors: [
               AppColors.softSand,
-              AppColors.goldenAccent.withValues(alpha: 0.28),
+              AppColors.goldenAccent.withOpacity(0.28),
             ],
           ),
         ),
@@ -46,7 +46,7 @@ class FoodImageView extends StatelessWidget {
               Icon(
                 Icons.soup_kitchen_rounded,
                 size: (height != null && height! < 70) ? 24 : 36,
-                color: AppColors.deepBurgundy.withValues(alpha: 0.7),
+                color: AppColors.deepBurgundy.withOpacity(0.7),
               ),
               if (fallbackLabel != null &&
                   (height == null || height! >= 95)) ...[

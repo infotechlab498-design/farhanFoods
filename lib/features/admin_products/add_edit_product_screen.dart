@@ -303,7 +303,7 @@ class _AddEditProductScreenState extends ConsumerState<AddEditProductScreen> {
                 ),
                 const SizedBox(height: 12),
                 DropdownButtonFormField<String>(
-                  initialValue: _category,
+                  value: _category,
                   decoration: const InputDecoration(labelText: 'Category'),
                   items: categories
                       .map((c) => DropdownMenuItem(value: c, child: Text(c)))
@@ -351,21 +351,21 @@ class _AddEditProductScreenState extends ConsumerState<AddEditProductScreen> {
                       SwitchListTile(
                         title: const Text('Available for Ordering'),
                         value: _isAvailable,
-                        activeThumbColor: AppColors.successGreen,
+                        activeColor: AppColors.successGreen,
                         onChanged: (v) => setState(() => _isAvailable = v),
                       ),
                       const Divider(height: 1),
                       SwitchListTile(
                         title: const Text('Featured / Popular Dish'),
                         value: _isFeatured,
-                        activeThumbColor: AppColors.deepBurgundy,
+                        activeColor: AppColors.deepBurgundy,
                         onChanged: (v) => setState(() => _isFeatured = v),
                       ),
                       const Divider(height: 1),
                       SwitchListTile(
                         title: const Text('Active (Visible in Menu)'),
                         value: _isActive,
-                        activeThumbColor: AppColors.deepBurgundy,
+                        activeColor: AppColors.deepBurgundy,
                         onChanged: (v) => setState(() => _isActive = v),
                       ),
                     ],

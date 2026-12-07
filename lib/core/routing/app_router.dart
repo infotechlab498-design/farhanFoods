@@ -60,13 +60,29 @@ class AppRoutes {
   static const String adminSettings = '/admin/settings';
 }
 
+class _AuthRouterRefreshNotifier extends ChangeNotifier {
+  _AuthRouterRefreshNotifier(Ref ref) {
+    ref.listen<AuthState>(authProvider, (prev, next) {
+      // Only trigger route re-evaluation when auth status or role changes
+      if (prev?.status != next.status ||
+          prev?.isAuthenticated != next.isAuthenticated ||
+          prev?.isAdmin != next.isAdmin) {
+        notifyListeners();
+      }
+    });
+  }
+}
+
 final goRouterProvider = Provider<GoRouter>((ref) {
-  final authState = ref.watch(authProvider);
+  final refreshNotifier = _AuthRouterRefreshNotifier(ref);
+  ref.onDispose(refreshNotifier.dispose);
 
   return GoRouter(
     initialLocation: AppRoutes.splash,
+    refreshListenable: refreshNotifier,
     debugLogDiagnostics: false,
     redirect: (BuildContext context, GoRouterState state) {
+      final authState = ref.read(authProvider);
       final loc = state.matchedLocation;
 
       if (authState.status == AuthStatus.initializing) {
@@ -159,8 +175,10 @@ final goRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.orderSuccess,
         builder: (_, state) {
-          final order = state.extra as OrderModel;
-          return OrderSuccessScreen(order: order);
+          if (state.extra is OrderModel) {
+            return OrderSuccessScreen(order: state.extra as OrderModel);
+          }
+          return const MyOrdersScreen();
         },
       ),
       GoRoute(
