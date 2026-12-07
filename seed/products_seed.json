@@ -1,0 +1,123 @@
+[
+  {
+    "ProductID": "PROD-1001",
+    "Name": "Paya",
+    "Description": "Slow-cooked traditional Pakistani paya with rich aromatic gravy.",
+    "Category": "Breakfast",
+    "HalfPrice": 600,
+    "FullPrice": 1000,
+    "IsActive": true,
+    "IsAvailable": true,
+    "IsFeatured": true
+  },
+  {
+    "ProductID": "PROD-1002",
+    "Name": "Anda Chany",
+    "Description": "Classic Lahore-style spiced chickpeas served with boiled egg.",
+    "Category": "Breakfast",
+    "HalfPrice": 180,
+    "FullPrice": 280,
+    "IsActive": true,
+    "IsAvailable": true,
+    "IsFeatured": true
+  },
+  {
+    "ProductID": "PROD-1003",
+    "Name": "Kofta Chany",
+    "Description": "Tender spiced meatballs simmered in flavorful chany masala.",
+    "Category": "Curry",
+    "HalfPrice": 180,
+    "FullPrice": 300,
+    "IsActive": true,
+    "IsAvailable": true,
+    "IsFeatured": true
+  },
+  {
+    "ProductID": "PROD-1004",
+    "Name": "Nehari",
+    "Description": "Rich slow-braised beef nehari finished with ginger and traditional spices.",
+    "Category": "Desi Food",
+    "HalfPrice": 450,
+    "FullPrice": 700,
+    "IsActive": true,
+    "IsAvailable": true,
+    "IsFeatured": true
+  },
+  {
+    "ProductID": "PROD-1005",
+    "Name": "Fry Chany",
+    "Description": "Sauteed spiced chickpeas cooked in rich desi ghee.",
+    "Category": "Breakfast",
+    "HalfPrice": 150,
+    "FullPrice": 270,
+    "IsActive": true,
+    "IsAvailable": true,
+    "IsFeatured": false
+  },
+  {
+    "ProductID": "PROD-1006",
+    "Name": "Daal",
+    "Description": "Comforting home-style tempered lentils with roasted garlic tarka.",
+    "Category": "Curry",
+    "HalfPrice": 150,
+    "FullPrice": 250,
+    "IsActive": true,
+    "IsAvailable": true,
+    "IsFeatured": false
+  },
+  {
+    "ProductID": "PROD-1007",
+    "Name": "Daal Chawal",
+    "Description": "Steamed basmati rice served with flavorful Pakistani daal.",
+    "Category": "Rice",
+    "HalfPrice": 150,
+    "FullPrice": 250,
+    "IsActive": true,
+    "IsAvailable": true,
+    "IsFeatured": true
+  },
+  {
+    "ProductID": "PROD-1008",
+    "Name": "Achaar",
+    "Description": "Traditional tangy Pakistani mixed pickle (configure price in Admin Dashboard).",
+    "Category": "Sides",
+    "HalfPrice": 0,
+    "FullPrice": 0,
+    "IsActive": true,
+    "IsAvailable": false,
+    "IsFeatured": false
+  },
+  {
+    "ProductID": "PROD-1009",
+    "Name": "Raita",
+    "Description": "Fresh chilled mint and cumin yogurt raita (configure price in Admin Dashboard).",
+    "Category": "Sides",
+    "HalfPrice": 0,
+    "FullPrice": 0,
+    "IsActive": true,
+    "IsAvailable": false,
+    "IsFeatured": false
+  },
+  {
+    "ProductID": "PROD-1010",
+    "Name": "Salad",
+    "Description": "Freshly sliced kachumber salad (configure price in Admin Dashboard).",
+    "Category": "Sides",
+    "HalfPrice": 0,
+    "FullPrice": 0,
+    "IsActive": true,
+    "IsAvailable": false,
+    "IsFeatured": false
+  },
+  {
+    "ProductID": "PROD-1011",
+    "Name": "Shami",
+    "Description": "Crispy pan-seared spiced shami kabab (configure price in Admin Dashboard).",
+    "Category": "Extras",
+    "HalfPrice": 0,
+    "FullPrice": 0,
+    "IsActive": true,
+    "IsAvailable": false,
+    "IsFeatured": false
+  }
+]

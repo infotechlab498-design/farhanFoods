@@ -1,0 +1,2 @@
+# Place optional local PNG/SVG food or logo assets here if bundled offline.
+# Reference paths in pubspec.yaml under flutter.assets.

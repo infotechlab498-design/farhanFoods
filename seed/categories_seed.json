@@ -1,0 +1,8 @@
+[
+  { "CategoryID": "CAT-1", "CategoryName": "Breakfast", "IsActive": true, "SortOrder": 1 },
+  { "CategoryID": "CAT-2", "CategoryName": "Desi Food", "IsActive": true, "SortOrder": 2 },
+  { "CategoryID": "CAT-3", "CategoryName": "Curry", "IsActive": true, "SortOrder": 3 },
+  { "CategoryID": "CAT-4", "CategoryName": "Rice", "IsActive": true, "SortOrder": 4 },
+  { "CategoryID": "CAT-5", "CategoryName": "Sides", "IsActive": true, "SortOrder": 5 },
+  { "CategoryID": "CAT-6", "CategoryName": "Extras", "IsActive": true, "SortOrder": 6 }
+]

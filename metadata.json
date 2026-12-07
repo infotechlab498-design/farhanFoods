@@ -1,0 +1,6 @@
+{
+  "name": "Farhan Foods",
+  "description": "Complete Flutter & Dart restaurant ordering app and admin dashboard for Farhan Foods powered by Firebase Authentication, Google Sheets (Apps Script), and WhatsApp Click-to-Chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
